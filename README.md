@@ -106,6 +106,7 @@ footer{background:#171717;color:white;text-align:center;padding:22px}
 <section class="contact" id="contact">
 <h2 class="title">Contact Us</h2>
 <p>Interested in our collection?</p>
+ <p>"Home delivery address"</p>
 <a class="btn" href="https://wa.me/91XXXXXXXXXX">WhatsApp Us</a>
 </section>
 
